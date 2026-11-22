@@ -12,7 +12,7 @@ import scipy.stats as ss
 # Import project modules #
 #------------------------#
 
-from pygenutils.arrays_and_lists.maths import window_sum
+from statflow.core.moving_operations import window_sum
 
 #-------------------------#
 # Define custom functions #

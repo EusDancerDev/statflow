@@ -379,7 +379,7 @@ def hdy_interpolation(hdy_df: pd.DataFrame,
     # Calculate wind direction using meteorological convention
     print("\nCalculating the wind direction from the meteorological point of view...")
     # Import here to avoid circular imports
-    from climalab.meteorological_variables import meteorological_wind_direction
+    from climalab.meteorological.variables import meteorological_wind_direction
     wind_dir_meteo_interp = meteorological_wind_direction(hdy_interp.u10.values, hdy_interp.v10.values)
 
     return hdy_interp, wind_dir_meteo_interp

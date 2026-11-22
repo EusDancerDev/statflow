@@ -3,7 +3,7 @@
 
 # statkit/__init__.py
 
-__version__ = "3.8.0"
+__version__ = "3.8.2"
 
 # Define what should be available when using 'from statflow import *'
 __all__ = [

@@ -82,13 +82,11 @@ If you're planning to contribute to the project or work with the source code, fo
 git clone https://github.com/EusDancerDev/statflow.git
 cd statflow
 
-# Install in editable mode with dev + climate dependencies (pytest, xarray, climarraykit, …)
-pip install -e .[dev]
+# Install with dev + climate dependencies (pytest, xarray, climarraykit, …)
+pip install .[dev]
 ```
 
-**Note**: The `-e` flag installs the package in "editable" mode, meaning changes to the source code are immediately reflected without reinstalling.
-
-Use `pip install -e .` for the **core** dependency set only; use `pip install -e .[climate]` if you need xarray/climarraykit without the full dev toolchain.
+Use `pip install .` for the **core** dependency set only; use `pip install .[climate]` if you need xarray/climarraykit without the full dev toolchain.
 
 #### Alternative Setup (Explicit Git Dependencies)
 
@@ -102,8 +100,8 @@ cd statflow
 # Install development dependencies from requirements-dev.txt
 pip install -r requirements-dev.txt
 
-# Install in editable mode (after satisfying requirements-dev.txt)
-pip install -e .[climate]
+# Install the climate extra (after satisfying requirements-dev.txt)
+pip install .[climate]
 ```
 
 This approach gives you the latest development versions of interdependent packages from Git; add **`[climate]`** (or **`[dev]`**, which includes climate) so xarray-dependent climatology modules import cleanly.
@@ -111,7 +109,7 @@ This approach gives you the latest development versions of interdependent packag
 If you encounter import errors after cloning:
 
 1. **For regular users**: Run `pip install statflow` (core dependencies) or `pip install 'statflow[climate]'` for xarray workflows
-2. **For developers**: Run `pip install -e .[dev]` to include development tools and the climate stack
+2. **For developers**: Run `pip install .[dev]` to include development tools and the climate stack
 3. **Verify Python environment**: Make sure you're using a compatible Python version (3.10+)
 4. **Check scientific computing libraries**: Ensure SciPy is available; for xarray workflows, install **`statflow[climate]`** (or **`[dev]`** when developing)
 
@@ -134,15 +132,15 @@ try:
 except ImportError as e:
     print(f"❌ Import error: {e}")
     print("💡 For regular users: pip install statflow  # add [climate] if you need xarray")
-    print("💡 For developers: pip install -e .[dev]")
+    print("💡 For developers: pip install .[dev]")
 ```
 
 ### Implementation Notes
 
 - **Core dependencies** (always installed with `statflow`): NumPy, pandas, SciPy, filewise, pygenutils.
 - **Optional `[climate]` extra**: xarray and climarraykit for climatology modules that use `_climate_deps`.
-- **Development**: `pip install -e .[dev]` includes development tools and the climate stack for local testing.
-- **requirements-dev.txt** (Git pins): optional for installing bleeding-edge interdependent packages from source before `pip install -e .[dev]` or `.[climate]`.
+- **Development**: `pip install .[dev]` includes development tools and the climate stack for local testing.
+- **requirements-dev.txt** (Git pins): optional for installing bleeding-edge interdependent packages from source before `pip install .[dev]` or `.[climate]`.
 
 ## Usage
 
@@ -581,7 +579,7 @@ Contributions are welcome! Please feel free to submit a Pull Request for:
 ```bash
 git clone https://github.com/EusDancerDev/statflow.git
 cd statflow
-pip install -e ".[dev]"
+pip install ".[dev]"
 pytest  # Run test suite
 ```
 

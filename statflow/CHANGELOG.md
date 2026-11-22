@@ -4,6 +4,30 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [3.8.2] - 2026-11-22
+
+### Changed (3.8.2)
+
+#### **Installation** (changing; 3.8.2)
+
+- **Install docs:** document a normal `pip install` of the local checkout in **`README.md`** and **`requirements-dev.txt`**. The instructions no longer use an editable install.
+- **Version:** release **3.8.2** recorded in **`pyproject.toml`**, **`statflow/__init__.py`**, and **`recipe/meta.yaml`**.
+
+---
+
+## [3.8.1] - 2026-11-22
+
+### Fixed (3.8.1)
+
+#### **Imports** (fixing; 3.8.1)
+
+- **`periodic_climat_stats`:** import **`datetime_obj_converter`** from **`pygenutils.time_handling.time_utils`**.
+- **`variables`:** import **`window_sum`** from **`statflow.core.moving_operations`**.
+- **`representative_series`:** import **`meteorological_wind_direction`** from **`climalab.meteorological.variables`**.
+- **Version:** release **3.8.1** recorded in **`pyproject.toml`**, **`statflow/__init__.py`**, and **`recipe/meta.yaml`**.
+
+---
+
 ## [3.8.0] - 2026-04-02
 
 ### Changed (3.8.0)
