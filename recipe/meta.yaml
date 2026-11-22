@@ -16,7 +16,7 @@ requirements:
   host:
     - python >=3.10
     - pip
-    - setuptools >=68.0
+    - setuptools >=77
     - wheel
   run:
     - python >=3.10
@@ -35,6 +35,7 @@ test:
 about:
   home: https://github.com/EusDancerDev/statflow
   license: MIT
+  license_family: MIT
   license_file: LICENSE
   summary: Statistical toolkit for time series, signal processing, and climatology in Python
   description: |

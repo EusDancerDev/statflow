@@ -1,11 +1,12 @@
 [build-system]
-requires = ["setuptools>=68.0", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "statflow"
 version = "3.8.2"
-license = {file = "LICENSE"}
+license = "MIT"
+license-files = ["LICENSE"]
 description = "A versatile statistical toolkit for Python, featuring core statistical methods, time series analysis, signal processing, and climatology tools"
 keywords = ["statistics", "time series", "signal processing", "climatology", "data analysis"]
 readme = {file = "README.md", content-type = "text/markdown"}
