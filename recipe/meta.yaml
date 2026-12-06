@@ -10,6 +10,7 @@ source:
 
 build:
   noarch: python
+  number: 1
   script: "{{ PYTHON }} -m pip install . --no-deps --ignore-installed -vv"
 
 requirements:
@@ -20,11 +21,12 @@ requirements:
     - wheel
   run:
     - python >=3.10
-    - pip
     - numpy >=2.2.3
     - pandas >=2.2.3
     - scipy >=1.7.0
-    # filewise, pygenutils, paramlib: PyPI pins via recipe/post-link.sh
+    - filewise >=3.14.0
+    - pygenutils >=17.1.0
+    - paramlib >=3.5.0
 
 test:
   imports:
