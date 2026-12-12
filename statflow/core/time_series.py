@@ -129,7 +129,7 @@ def periodic_statistics(obj,
     if season_months is not None:
         if seas_mon_arg_type != "list":
             raise TypeError("Expected a list for parameter 'season_months' "
-                            f"(number {seas_months_arg_pos}) got '{seas_mon_arg_type}'.")
+                            f"(number {seas_months_arg_pos}) got {seas_mon_arg_type!r}.")
         
         if len(season_months) != 3:
             raise ValueError(SEASON_MONTH_FMT_ERROR_TEMPLATE)
@@ -182,7 +182,7 @@ def periodic_statistics(obj,
                                                         yearfirst=yearfirst)
                     df_copy = df_copy.dropna(subset=[date_key])
                 except Exception as e:
-                    raise ValueError(f"Could not convert column '{date_key}' to datetime: {str(e)}")
+                    raise ValueError(f"Could not convert column {date_key!r} to datetime: {str(e)}")
             
             # Proceed only if we have valid data after cleaning
             if len(df_copy) == 0:

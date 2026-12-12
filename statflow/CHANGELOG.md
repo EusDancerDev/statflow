@@ -4,6 +4,23 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [3.8.4] - 2026-12-12
+
+### Changed (3.8.4)
+
+#### **Messages** (changing; 3.8.4)
+
+- Exception text that wrapped one interpolated value in quotes now uses `{value!r}`. A plain string prints the same text, and quotes inside the value are escaped. A non-string is shown with `repr`.
+- **`interpolation_methods`:** the missing-order error names the method with `repr`.
+- **`time_series`:** the `season_months` type error, and the error raised when a date column cannot be converted.
+- **`periodic_climat_stats`:** the `season_months` type error names the parameter and the received type with `repr`.
+
+#### **Release** (changing; 3.8.4)
+
+- **Version:** release **3.8.4** recorded in **`pyproject.toml`**, **`statflow/__init__.py`**, and **`recipe/meta.yaml`**. The conda build number is **0**.
+
+---
+
 ## [3.8.3] - 2026-12-02
 
 ### Changed (3.8.3)

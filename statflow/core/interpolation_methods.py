@@ -227,7 +227,7 @@ def interp_pd(data, method: str = 'linear', order: int | None = None, axis: int 
     # Order specification for particular methods
     if method in ["polynomial", "spline"]:
         if order is None:
-            raise ValueError(f"Order must be specified for '{method}' interpolation.")
+            raise ValueError(f"Order must be specified for {method!r} interpolation.")
     
     # Program progression #
     #######################

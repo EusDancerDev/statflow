@@ -158,8 +158,8 @@ def _validate_inputs(time_freq: str, season_months: list[int] | None, statistic:
         
         if seas_mon_arg_type != "list":
             raise TypeError("Expected a list for parameter "
-                            f"'{param_keys[seas_months_arg_pos]}', "
-                            f"got '{seas_mon_arg_type}'.")
+                            f"{param_keys[seas_months_arg_pos]!r}, "
+                            f"got {seas_mon_arg_type!r}.")
         
         if (season_months and len(season_months) != 3):
             raise ValueError(SEASON_MONTH_FMT_ERROR_TEMPLATE)
