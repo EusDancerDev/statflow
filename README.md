@@ -594,6 +594,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **International Standards** (ISO 15927-4:2005) for representative weather data methodologies
 - **Open Source Contributors** for continuous improvement and feedback
 
+## Version
+
+Current version: **3.8.5**
+
+For detailed changelog, see [CHANGELOG.md](CHANGELOG.md).
+
 ## Citation
 
 If you use statflow in your research, please cite:
@@ -604,7 +610,7 @@ If you use statflow in your research, please cite:
   author={Gabantxo, Jon Ander},
   year={2026},
   url={https://github.com/EusDancerDev/statflow},
-  version={3.8.0}
+  version={3.8.5}
 }
 ```
 

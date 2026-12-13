@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "statflow"
-version = "3.8.4"
+version = "3.8.5"
 license = "MIT"
 license-files = ["LICENSE"]
 description = "A versatile statistical toolkit for Python, featuring core statistical methods, time series analysis, signal processing, and climatology tools"

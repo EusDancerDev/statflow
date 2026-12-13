@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [3.8.5] - 2026-12-13
+
+### Changed (3.8.5)
+
+#### **Documentation** (changing; 3.8.5)
+
+- **`README.md`:** state release **3.8.5**. The file did not previously name the package version, and the citation still said **3.8.0**.
+
+#### **Release** (changing; 3.8.5)
+
+- **Version:** release **3.8.5** recorded in **`pyproject.toml`**, **`statflow/__init__.py`**, **`recipe/meta.yaml`**, and **`README.md`**. The conda build number is **0**.
+
+---
+
 ## [3.8.4] - 2026-12-12
 
 ### Changed (3.8.4)
